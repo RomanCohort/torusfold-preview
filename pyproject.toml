@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "torusfold-scheme2"
+version = "0.1.0"
+description = "circRNA 3D structure prediction: zero-training geometric constraint solving + OpenMM coarse-grained refinement (Scheme 2)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "TorusFold Contributors" }]
+keywords = ["circRNA", "RNA structure", "3D structure prediction", "OpenMM", "geometric constraints"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+refine = ["openmm>=8.0"]          # OpenMM 粗粒度精修（可选，缺失时 predict_3d 会报清晰错误）
+vienna = []                        # ViennaRNA 需 conda install -c bioconda viennarna，pip 装不了
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/RomanCohort/torusfold-scheme2"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"

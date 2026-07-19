@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# 数据/输出（不进仓库）
+data/
+*.npy
+*.fasta
+*.fa
+*.fa.gz
+*.pdb
+outputs/
+results/
+
+# 环境
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
