@@ -27,6 +27,9 @@ Scheme 2 由两阶段组成：
 ## 安装
 
 ```bash
+git clone https://github.com/RomanCohort/torusfold-preview.git
+cd torusfold-preview
+
 # 核心包（纯 numpy）
 pip install -e .
 
@@ -74,7 +77,7 @@ refined, e0, e1 = openmm_refine(init, pairs, platform_name="CPU")
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+MITNC-1.0，见 [LICENSE](LICENSE)。
 
 ## 引用
 
